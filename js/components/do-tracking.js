@@ -147,7 +147,7 @@ const DoTracking = {
           <!-- Milestones Area -->
           <div class="space-y-6 flex flex-col justify-start">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-slate-50 dark:bg-slate-840 px-3 py-2 rounded border dark:border-slate-700">
-              <h4 class="font-bold text-slate-800 dark:text-white text-[11px] uppercase tracking-wider font-sans font-semibold">Progress Shipping Milestone</h4>
+              <h4 class="font-bold text-slate-800 dark:text-white text-[11px] uppercase tracking-wider font-sans font-semibold">Progress Shipping</h4>
               <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 font-sans tracking-wide font-bold bg-emerald-50 dark:bg-emerald-950/30 px-2 py-0.5 rounded">{{ trackingPercentage }} Selesai</span>
             </div>
             <div class="status-bar dark:bg-slate-850 rounded-full overflow-hidden">
